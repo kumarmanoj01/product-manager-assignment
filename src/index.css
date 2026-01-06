@@ -1,0 +1,270 @@
+/*  GLOBAL RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", system-ui, sans-serif;
+}
+
+body {
+  background: #f1f5f9;
+  color: #0f172a;
+}
+
+/*  MAIN CONTAINER */
+.container {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 28px;
+  background: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 25px 60px rgba(15, 23, 42, 0.08);
+}
+
+h1 {
+  text-align: center;
+  font-size: 30px;
+  margin-bottom: 30px;
+  color: #020617;
+}
+
+/*  CONTROLS (SEARCH + TOGGLE) */
+.controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+input[type="text"],
+input[type="number"],
+textarea {
+  width: 100%;
+  padding: 12px 14px;
+  font-size: 15px;
+  border-radius: 10px;
+  border: 1px solid #cbd5f5;
+  background: #f8fafc;
+}
+
+input:focus,
+textarea:focus {
+  outline: none;
+  border-color: #2563eb;
+  background: #ffffff;
+}
+
+/* BUTTONS (GLOBAL) */
+button {
+  padding: 11px 18px;
+  font-size: 14px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.25s ease;
+}
+
+/*   VIEW TOGGLE */
+.view-toggle {
+  display: flex;
+  gap: 10px;
+}
+
+.view-toggle button {
+  background: #e2e8f0;
+  color: #020617;
+}
+
+.view-toggle button.active {
+  background: #2563eb;
+  color: white;
+}
+
+/*  TABLE VIEW */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+thead {
+  background: #2563eb;
+  color: white;
+}
+
+th, td {
+  padding: 14px;
+  font-size: 15px;
+  text-align: left;
+}
+
+tbody tr {
+  border-bottom: 1px solid #e2e8f0;
+}
+
+tbody tr:hover {
+  background: #f8fafc;
+}
+
+/*  TABLE ACTION BUTTONS */
+td button {
+  margin-right: 8px;
+}
+
+button.edit {
+  background: #16a34a;
+  color: white;
+}
+
+button.edit:hover {
+  background: #15803d;
+}
+
+button.delete {
+  background: #dc2626;
+  color: white;
+}
+
+button.delete:hover {
+  background: #b91c1c;
+}
+
+/*   CARD GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 26px;
+  margin-top: 18px;
+}
+
+/*   PRODUCT CARD (PREMIUM) */
+.product-card {
+  background: white;
+  border-radius: 18px;
+  padding: 24px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 18px 40px rgba(2, 6, 23, 0.08);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: all 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 30px 70px rgba(2, 6, 23, 0.14);
+}
+
+/* CARD HEADER */
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.card-header h3 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #020617;
+}
+
+/* CATEGORY BADGE */
+.badge {
+  background: #e0e7ff;
+  color: #1e40af;
+  padding: 6px 14px;
+  font-size: 13px;
+  border-radius: 999px;
+}
+
+/* CARD BODY */
+.card-body p {
+  font-size: 15px;
+  margin-bottom: 6px;
+  color: #334155;
+}
+
+.card-body .desc {
+  margin-top: 12px;
+  font-size: 14px;
+  color: #475569;
+}
+
+/* CARD ACTIONS */
+.card-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 22px;
+}
+
+.card-actions button {
+  flex: 1;
+}
+
+/* PRODUCT FORM*/
+form {
+  margin-top: 40px;
+  background: #f8fafc;
+  padding: 26px;
+  border-radius: 18px;
+  border: 1px solid #e5e7eb;
+}
+
+form h2 {
+  margin-bottom: 20px;
+  font-size: 22px;
+  color: #020617;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 18px;
+}
+
+form textarea {
+  grid-column: 1 / -1;
+  min-height: 90px;
+}
+
+form button {
+  margin-top: 18px;
+  background: #2563eb;
+  color: white;
+}
+
+form button:hover {
+  background: #1e40af;
+}
+
+/*  PAGINATION*/
+.pagination {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 30px;
+}
+
+.pagination button {
+  background: #e2e8f0;
+  color: #020617;
+}
+
+.pagination button.active {
+  background: #2563eb;
+  color: white;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .controls {
+    flex-direction: column;
+  }
+
+  h1 {
+    font-size: 24px;
+  }
+}
